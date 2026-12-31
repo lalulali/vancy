@@ -12,6 +12,7 @@
     "skill://.agents/skills/cv-reviewer/SKILL.md",
     "skill://.agents/skills/cover-letter-builder/SKILL.md",
     "skill://.agents/skills/cover-letter-reviewer/SKILL.md",
+    "skill://.agents/skills/cold-email-builder/SKILL.md",
     "skill://.agents/skills/linkedin-profile-builder/SKILL.md",
     "skill://.agents/skills/portfolio-case-study-builder/SKILL.md",
     "skill://.agents/skills/reference-sheet-builder/SKILL.md",

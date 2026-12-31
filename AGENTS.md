@@ -79,6 +79,7 @@ The full instructions for each task live in a skill. Load the skill's body when 
 | | `cv-reviewer` | Score and strengthen an existing CV |
 | | `cover-letter-builder` | Write a tailored cover letter or email |
 | | `cover-letter-reviewer` | Score and strengthen a cover letter |
+| | `cold-email-builder` | Write, rewrite, or audit cold outreach emails (need-first opener + fit bridge) |
 | Presence | `linkedin-profile-builder` | Headline, About, experience, outreach |
 | | `portfolio-case-study-builder` | Turn real projects into case studies |
 | | `reference-sheet-builder` | Choose, ask and list referees (consent first) |
@@ -97,6 +98,7 @@ If a skill is not installed, tell the user to install it (`npx vancy` or `npx sk
 | Review, score, or improve an existing CV | `cv-reviewer` |
 | Write a cover letter, cover email, or motivation letter | `cover-letter-builder` |
 | Review or improve an existing cover letter | `cover-letter-reviewer` |
+| Write, rewrite, or audit a cold outreach email (hiring manager, recruiter, speculative, or supervisor) | `cold-email-builder` |
 | Write or fix a LinkedIn profile or outreach | `linkedin-profile-builder` |
 | Write up a project for a portfolio | `portfolio-case-study-builder` |
 | Prepare references | `reference-sheet-builder` |
